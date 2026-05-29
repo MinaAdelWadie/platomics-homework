@@ -5,7 +5,7 @@ Built with Python + Flask, containerized with Docker, and ready for production o
 
 ---
 
-## 🚀 Quickest Way to Run — GitHub Codespaces (zero install)
+##  Quickest Way to Run — GitHub Codespaces (zero install)
 
 1. Click **Code → Codespaces → Create codespace** at the top of this repo
 2. Wait ~1 minute for the environment to set up
@@ -17,7 +17,7 @@ No installs, no commands needed.
 
 ---
 
-## 🐳 Run Locally with Docker Compose
+##  Run Locally with Docker Compose
 
 The only requirement is [Docker Desktop](https://www.docker.com/products/docker-desktop).
 
@@ -37,7 +37,7 @@ curl http://localhost:8080/health  # still OK
 
 ---
 
-## 📡 API Usage
+##  API Usage
 
 ### Convert a value
 ```
@@ -75,7 +75,7 @@ curl http://localhost:8080/
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 ├── .devcontainer/
@@ -96,7 +96,7 @@ curl http://localhost:8080/
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 pip install flask pytest
@@ -107,7 +107,7 @@ pytest tests/ -v
 
 ---
 
-## 🏛️ Production Architecture (Part 2)
+##  Production Architecture (Part 2)
 
 ### Overview
 
@@ -132,13 +132,13 @@ Users → DNS (Cloudflare) → TLS → Load Balancer (AWS ALB)
 
 ### CI/CD Pipeline
 On every push to `main`:
-1. ✅ Run pytest test suite
-2. 🐳 Build Docker image and push to GHCR with commit SHA tag
-3. ☸️ Apply updated Kubernetes manifests and wait for rollout
+1.  Run pytest test suite
+2.  Build Docker image and push to GHCR with commit SHA tag
+3.  Apply updated Kubernetes manifests and wait for rollout
 
 ---
 
-## 📋 Requirements Checklist
+##  Requirements Checklist
 
 ### Part 1 — Coding Challenge
 - [x] HTTP API on port 8080
