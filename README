@@ -11,7 +11,8 @@ Built with Python + Flask, containerized with Docker, and ready for production o
 2. Wait ~1 minute for the environment to set up
 3. The app starts automatically on port 8080
 4. A preview tab opens in your browser — it's live!
-
+you can convert a nuber as bellow ex from the browser.
+https://probable-space-orbit-vqr5vwxxwpcw7w6-8080.app.github.dev/convert/255/dec/hex
 No installs, no commands needed.
 
 ---

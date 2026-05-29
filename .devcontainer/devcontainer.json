@@ -3,7 +3,7 @@
   "image": "mcr.microsoft.com/devcontainers/python:3.12",
 
   "postCreateCommand": "pip install flask pytest",
-  "postStartCommand": "python app.py &",
+  "postStartCommand": "pip install flask pytest && python app.py &",
 
   "forwardPorts": [8080],
   "portsAttributes": {
